@@ -1,5 +1,6 @@
 # Nhật ký sử dụng AI (AI_LOG.md)
 
+- **Sinh viên:** Nguyễn Ngọc Tuấn
 - **Môn học:** PHY10615 – Phát triển ứng dụng web
 - **Bài tập:** BT3 – Portfolio v2 (`portfolio-react`)
 - **Mức áp dụng theo quy định môn học:** **Mức 3 · AI cộng tác** (được dùng AI hỗ trợ tạo đoạn code nhỏ và rà lỗi, nhưng sinh viên phải đọc hiểu, tự kiểm chứng và tự chịu trách nhiệm với mọi dòng code).
@@ -14,6 +15,7 @@
 | Kiến trúc component & biểu đồ SVG | Đề xuất chia 14 component từ dữ liệu BT1 và công thức quy đổi toạ độ trục Y cho biểu đồ đường SVG (`LineChart.jsx`). | Đọc lại toàn bộ props truyền từ `App.jsx` xuống từng component, kéo thanh trượt và bấm chọn từng điểm trên đồ thị bằng chuột và bàn phím. |
 | Custom hook `useRepos` & xử lý 3 trạng thái | Viết khung `src/lib/github.js` (cache `localStorage` 10 phút) và `src/hooks/useRepos.js` có biến cờ `ignore` cleanup, suy ra `loading`. | Bật DevTools → Network → **Slow 4G** để xác nhận hiện `RepoSkeleton` trước khi tải xong; kiểm tra mục Application → Local Storage thấy key `repos:ngoctuan-hcmus`. |
 | Rà lỗi build & tối ưu Accessibility | Phát hiện lỗi gõ sai tên file `ThemeToggle.jsx` / thiếu `Skills.jsx`; gợi ý dùng `<dialog>` + `showModal()`, `:focus-visible` và đổi `<svg role="group">` trong `LineChart.jsx`. | Tự chạy `npm run lint` (`oxlint` 0 lỗi/cảnh báo) và `npm run build` (`vite build`), tự kiểm tra mở/đóng modal hoàn toàn bằng `Tab` / `Enter` / `Esc`, và đo Lighthouse Accessibility trên Chrome. |
+| Tinh chỉnh giao diện & sửa lỗi tìm kiếm | Gợi ý bảng màu ấm, tách ô tìm kiếm riêng hàng sửa lỗi bị bóp chữ, nút SVG Mặt trời ↔ Mặt trăng, gom bộ lọc 5 nhóm chủ đề và sửa lỗi màn hình trắng do lệch prop ở `Skills.jsx`. | Tự duyệt bản xem trước HTML, yêu cầu sửa lại tên ngành/trường chính xác, tự chạy `npm run lint`, `npm run build`, deploy Vercel và kiểm tra link production ở cửa sổ ẩn danh. |
 | Khung tài liệu `README.md` | Soạn khung `README.md` gồm sơ đồ cây component Mermaid và bảng tóm tắt component. | Đối chiếu lại đúng 14 file component trong `src/`, tự chụp màn hình giao diện và kết quả Lighthouse để chèn vào README. |
 
 ---

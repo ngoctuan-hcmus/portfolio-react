@@ -5,8 +5,7 @@ Bài tập **BT3 – Portfolio v2** môn **PHY10615 – Phát triển ứng dụ
 ## Liên kết
 
 - **Repo GitHub:** https://github.com/ngoctuan-hcmus/portfolio-react
-- **Demo Production (Vercel):** <!-- Dán link production Vercel của bạn vào đây sau khi deploy -->
-
+- **Demo Production (Vercel):** portfolio-react-seven-delta-25.vercel.app
 ---
 
 ## Tính năng chính
