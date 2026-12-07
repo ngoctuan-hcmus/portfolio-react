@@ -31,11 +31,15 @@ export default function ContactForm() {
   }
 
   return (
-    <form className="space-y-3" onSubmit={submit} noValidate>
+    <form
+      className="space-y-4 rounded-xl border border-paper-border bg-white p-5 transition-colors duration-300 dark:border-charcoal-border dark:bg-charcoal-surface"
+      onSubmit={submit}
+      noValidate
+    >
       <div>
         <label
           htmlFor="name"
-          className="mb-1 block text-xs font-semibold text-slate-700 dark:text-slate-300"
+          className="mb-1.5 block text-xs font-medium text-ink-muted dark:text-ink-dark-muted"
         >
           Họ tên
         </label>
@@ -45,10 +49,10 @@ export default function ContactForm() {
           value={form.name}
           onChange={update}
           placeholder="Nguyễn Văn A"
-          className="w-full rounded-lg border border-slate-300 bg-slate-50 px-3 py-2 text-sm text-slate-900 focus:border-brand-500 focus:outline-none focus:ring-2 focus:ring-brand-500/30 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100"
+          className="w-full rounded-lg border border-paper-border bg-paper px-3 py-2 text-sm text-ink placeholder:text-ink-caption focus:border-brand-700 focus:outline-none focus:ring-2 focus:ring-brand-500/20 dark:border-charcoal-border dark:bg-charcoal dark:text-ink-dark dark:placeholder:text-ink-dark-caption dark:focus:border-brand-400"
         />
         {errors.name && (
-          <p role="alert" className="mt-1 text-xs font-medium text-red-600 dark:text-red-400">
+          <p role="alert" className="mt-1 text-xs font-medium text-red-700 dark:text-red-300">
             {errors.name}
           </p>
         )}
@@ -57,7 +61,7 @@ export default function ContactForm() {
       <div>
         <label
           htmlFor="email"
-          className="mb-1 block text-xs font-semibold text-slate-700 dark:text-slate-300"
+          className="mb-1.5 block text-xs font-medium text-ink-muted dark:text-ink-dark-muted"
         >
           Email
         </label>
@@ -68,10 +72,10 @@ export default function ContactForm() {
           value={form.email}
           onChange={update}
           placeholder="ten@example.com"
-          className="w-full rounded-lg border border-slate-300 bg-slate-50 px-3 py-2 text-sm text-slate-900 focus:border-brand-500 focus:outline-none focus:ring-2 focus:ring-brand-500/30 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100"
+          className="w-full rounded-lg border border-paper-border bg-paper px-3 py-2 text-sm text-ink placeholder:text-ink-caption focus:border-brand-700 focus:outline-none focus:ring-2 focus:ring-brand-500/20 dark:border-charcoal-border dark:bg-charcoal dark:text-ink-dark dark:placeholder:text-ink-dark-caption dark:focus:border-brand-400"
         />
         {errors.email && (
-          <p role="alert" className="mt-1 text-xs font-medium text-red-600 dark:text-red-400">
+          <p role="alert" className="mt-1 text-xs font-medium text-red-700 dark:text-red-300">
             {errors.email}
           </p>
         )}
@@ -80,7 +84,7 @@ export default function ContactForm() {
       <div>
         <label
           htmlFor="message"
-          className="mb-1 block text-xs font-semibold text-slate-700 dark:text-slate-300"
+          className="mb-1.5 block text-xs font-medium text-ink-muted dark:text-ink-dark-muted"
         >
           Lời nhắn (tuỳ chọn)
         </label>
@@ -90,14 +94,14 @@ export default function ContactForm() {
           rows={2}
           value={form.message}
           onChange={update}
-          placeholder="Trao đổi về dự án hoặc học tập..."
-          className="w-full rounded-lg border border-slate-300 bg-slate-50 px-3 py-2 text-sm text-slate-900 focus:border-brand-500 focus:outline-none focus:ring-2 focus:ring-brand-500/30 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100"
+          placeholder="Trao đổi về đồ án, mô phỏng hoặc lập trình web..."
+          className="w-full rounded-lg border border-paper-border bg-paper px-3 py-2 text-sm text-ink placeholder:text-ink-caption focus:border-brand-700 focus:outline-none focus:ring-2 focus:ring-brand-500/20 dark:border-charcoal-border dark:bg-charcoal dark:text-ink-dark dark:placeholder:text-ink-dark-caption dark:focus:border-brand-400"
         />
       </div>
 
       <button
         type="submit"
-        className="cursor-pointer rounded-lg bg-brand-700 px-4 py-2 text-sm font-semibold text-white shadow-[0_2px_0_0_#7c2d12] transition hover:brightness-110 active:translate-y-0.5 active:shadow-none dark:bg-orange-500 dark:text-slate-950 dark:shadow-[0_2px_0_0_#9a3412]"
+        className="cursor-pointer rounded-lg bg-brand-700 px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-brand-800 dark:bg-brand-400 dark:text-charcoal dark:hover:bg-brand-100"
       >
         Gửi tin nhắn
       </button>
@@ -105,9 +109,9 @@ export default function ContactForm() {
       {sent && (
         <p
           role="status"
-          className="rounded-lg border border-emerald-200 bg-emerald-50 px-3 py-2 text-xs font-semibold text-emerald-700 dark:border-emerald-800/50 dark:bg-emerald-950/40 dark:text-emerald-300"
+          className="rounded-lg border border-emerald-200 bg-emerald-50 px-3 py-2 text-xs font-medium text-emerald-700 dark:border-emerald-800/50 dark:bg-emerald-950/30 dark:text-emerald-300"
         >
-          Đã gửi. Cảm ơn bạn!
+          Đã gửi. Cảm ơn bạn đã liên hệ!
         </p>
       )}
     </form>

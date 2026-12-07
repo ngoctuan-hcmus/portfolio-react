@@ -4,11 +4,35 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 @theme {
-  --color-brand-50: oklch(0.97 0.02 45);
-  --color-brand-100: oklch(0.93 0.05 45);
-  --color-brand-500: oklch(0.65 0.19 45);
-  --color-brand-700: oklch(0.50 0.16 45);
-  --color-brand-900: oklch(0.32 0.10 45);
+  --font-sans: "Be Vietnam Pro", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Consolas, monospace;
+
+  --color-paper: #FAF9F6;
+  --color-paper-subtle: #F3F1EC;
+  --color-paper-border: #E5E2DA;
+  --color-paper-border-hover: #CFCAC0;
+
+  --color-charcoal: #111110;
+  --color-charcoal-surface: #191917;
+  --color-charcoal-subtle: #22221F;
+  --color-charcoal-border: #2A2926;
+  --color-charcoal-border-hover: #3D3C37;
+
+  --color-ink: #18181B;
+  --color-ink-muted: #52525B;
+  --color-ink-caption: #6B6B73;
+
+  --color-ink-dark: #F5F4F0;
+  --color-ink-dark-muted: #A8A6A0;
+  --color-ink-dark-caption: #8E8C86;
+
+  --color-brand-50: #FBF0EA;
+  --color-brand-100: #F5DDD0;
+  --color-brand-400: #F08A5D;
+  --color-brand-500: #D95B26;
+  --color-brand-700: #B44314;
+  --color-brand-800: #9A360E;
+  --color-brand-900: #7C2D12;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -18,4 +42,9 @@
     animation-duration: 0.001ms !important;
     transition-duration: 0.001ms !important;
   }
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-brand-500);
+  outline-offset: 2px;
 }

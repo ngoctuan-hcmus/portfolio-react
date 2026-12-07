@@ -7,15 +7,15 @@ export default function ProjectList({ projects, onReset }) {
 
   if (projects.length === 0) {
     return (
-      <div className="space-y-3 rounded-2xl border border-slate-200 bg-white p-8 text-center dark:border-slate-800 dark:bg-slate-900">
-        <p className="text-sm font-medium text-slate-600 dark:text-slate-300">
-          Không có dự án nào khớp với bộ lọc hiện tại.
+      <div className="space-y-3 rounded-xl border border-paper-border bg-white p-8 text-center transition-colors duration-300 dark:border-charcoal-border dark:bg-charcoal-surface">
+        <p className="text-sm text-ink-muted dark:text-ink-dark-muted">
+          Không tìm thấy dự án nào phù hợp với từ khoá hoặc bộ lọc hiện tại.
         </p>
         {onReset && (
           <button
             type="button"
             onClick={onReset}
-            className="cursor-pointer rounded-lg border border-slate-300 bg-slate-50 px-3.5 py-1.5 text-xs font-semibold text-slate-800 shadow-[0_2px_0_0_#cbd5e1] hover:bg-slate-100 active:translate-y-0.5 active:shadow-none dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100"
+            className="cursor-pointer rounded-lg border border-paper-border bg-paper-subtle px-3.5 py-1.5 text-xs font-medium text-ink transition-colors hover:border-paper-border-hover dark:border-charcoal-border dark:bg-charcoal-subtle dark:text-ink-dark dark:hover:border-charcoal-border-hover"
           >
             Xoá bộ lọc
           </button>
@@ -26,7 +26,7 @@ export default function ProjectList({ projects, onReset }) {
 
   return (
     <>
-      <div className="grid gap-6 md:grid-cols-2">
+      <div className="grid gap-4 md:grid-cols-2">
         {projects.map((p) => (
           <ProjectCard key={p.id} project={p} onOpen={() => setSelected(p)} />
         ))}

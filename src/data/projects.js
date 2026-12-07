@@ -7,6 +7,7 @@ export const projects = [
       'Giải bài toán truyền nhiệt 2D bằng phương pháp sai phân hữu hạn trên Matlab, đánh giá phân bố nhiệt độ và hiệu quả cánh tản nhiệt.',
     year: '2026',
     role: 'Mô phỏng số & Phân tích dữ liệu',
+    group: 'Mô phỏng',
     tags: ['Matlab', 'Mô phỏng', 'Data'],
     highlights: [
       'Mô hình hoá phương trình truyền nhiệt trạng thái dừng và quá độ',
@@ -22,6 +23,7 @@ export const projects = [
       'Vẽ sơ đồ nguyên lý (Schematic) và đi dây mạch in (PCB Layout) 2 lớp cho bộ điều khiển trung tâm, tối ưu khối nguồn và chống nhiễu.',
     year: '2026',
     role: 'Thiết kế phần cứng',
+    group: 'Phần cứng',
     tags: ['Phần cứng', 'CAD', 'SnapMagic'],
     highlights: [
       'Thiết kế khối nguồn ổn áp tuyến tính và bảo vệ ngược cực',
@@ -37,6 +39,7 @@ export const projects = [
       'Viết chương trình Ladder Logic điều khiển băng tải kết hợp cảm biến quang và xi-lanh khí nén để phân loại sản phẩm theo chiều cao.',
     year: '2025',
     role: 'Lập trình điều khiển tự động',
+    group: 'Tự động hoá',
     tags: ['PLC', 'Tự động hoá'],
     highlights: [
       'Chu trình khởi động, dừng khẩn cấp (E-Stop) và đếm sản phẩm tự động',
@@ -52,6 +55,7 @@ export const projects = [
       'Đọc dữ liệu cảm biến nhiệt độ/ánh sáng từ vi điều khiển Arduino bằng C++, truyền về giao diện web hiển thị biểu đồ theo thời gian thực.',
     year: '2026',
     role: 'Nhúng & Giao diện Web',
+    group: 'Nhúng & Web',
     tags: ['Web', 'C++', 'Arduino'],
     highlights: [
       'Lấy mẫu cảm biến LM35 và LDR ổn định theo chu kỳ cố định',
@@ -67,6 +71,7 @@ export const projects = [
       'Áp dụng bộ lọc thông dải Butterworth và Notch 50 Hz bằng Python để loại bỏ nhiễu lưới điện và trôi đường nền trên tín hiệu điện tâm đồ.',
     year: '2025',
     role: 'Xử lý tín hiệu số',
+    group: 'Xử lý tín hiệu',
     tags: ['Python', 'Xử lý tín hiệu', 'Data'],
     highlights: [
       'Khử nhiễu tần số 50 Hz và trôi đường nền tần số thấp (< 0.5 Hz)',

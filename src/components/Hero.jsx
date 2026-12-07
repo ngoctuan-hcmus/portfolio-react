@@ -2,44 +2,56 @@ export default function Hero() {
   return (
     <section
       id="about"
-      className="flex flex-col-reverse items-center justify-between gap-8 rounded-2xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8 md:flex-row dark:border-slate-800 dark:bg-slate-900"
+      className="grid items-center gap-10 pb-14 md:grid-cols-[1fr_220px]"
     >
-      <div className="max-w-xl space-y-4">
-        <div className="inline-flex items-center gap-2 rounded-full border border-brand-100 bg-brand-50 px-3 py-1 text-xs font-semibold text-brand-700 dark:border-orange-800/50 dark:bg-orange-950/60 dark:text-orange-300">
-          <span className="h-2 w-2 rounded-full bg-brand-500" aria-hidden="true" />
-          ĐH Khoa học Tự nhiên · ĐHQG-HCM
-        </div>
-        <h1 className="text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl dark:text-slate-50">
-          Xin chào, mình là Nguyễn Ngọc Tuấn
-        </h1>
-        <p className="text-base leading-relaxed text-slate-600 dark:text-slate-300">
-          Sinh viên ngành <strong>Vật lý – Tin học</strong>, yêu thích mô phỏng vật lý, thiết kế mạch điều khiển nhúng (Arduino / PLC) và xây dựng giao diện web trực quan bằng React &amp; Next.js.
+      <div className="space-y-5">
+        <p className="font-mono text-xs tracking-wide text-brand-700 dark:text-brand-400">
+          Vật lý tin học, Trường Đại học Khoa học tự nhiên, ĐHQG-HCM
         </p>
-        <div className="flex flex-wrap gap-3 pt-1">
+        <h1 className="text-3xl font-bold leading-tight tracking-tight text-ink sm:text-5xl dark:text-ink-dark">
+          Nguyễn Ngọc Tuấn
+        </h1>
+        <p className="max-w-xl text-base leading-relaxed text-ink-muted sm:text-lg dark:text-ink-dark-muted">
+          Sinh viên ngành <strong className="font-semibold text-ink dark:text-ink-dark">Vật lý tin học</strong>, yêu thích mô phỏng số, thiết kế mạch điều khiển nhúng (Arduino / PLC) và xây dựng giao diện web rõ ràng, dễ kiểm chứng bằng React &amp; Next.js.
+        </p>
+        <div className="flex flex-wrap items-center gap-4 pt-1">
           <a
             href="#projects"
-            className="rounded-lg bg-brand-700 px-4 py-2 text-sm font-semibold text-white shadow-[0_2px_0_0_#7c2d12] transition hover:brightness-110 active:translate-y-0.5 active:shadow-none dark:bg-orange-500 dark:text-slate-950 dark:shadow-[0_2px_0_0_#9a3412]"
+            className="rounded-lg bg-brand-700 px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-brand-800 dark:bg-brand-400 dark:text-charcoal dark:hover:bg-brand-100"
           >
-            Xem dự án
+            Xem 5 dự án
           </a>
           <a
             href="#contact"
-            className="rounded-lg border border-slate-300 bg-white px-4 py-2 text-sm font-semibold text-slate-900 shadow-[0_2px_0_0_#cbd5e1] transition hover:bg-slate-50 active:translate-y-0.5 active:shadow-none dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100 dark:shadow-[0_2px_0_0_#020617] dark:hover:bg-slate-700"
+            className="rounded-lg border border-paper-border bg-white px-4 py-2.5 text-sm font-medium text-ink transition-colors hover:border-paper-border-hover dark:border-charcoal-border dark:bg-charcoal-surface dark:text-ink-dark dark:hover:border-charcoal-border-hover"
           >
-            Liên hệ
+            Liên hệ →
+          </a>
+          <a
+            href="https://github.com/ngoctuan-hcmus"
+            target="_blank"
+            rel="noreferrer"
+            className="font-mono text-xs font-medium text-ink-muted transition-colors hover:text-ink hover:underline underline-offset-4 dark:text-ink-dark-muted dark:hover:text-ink-dark"
+          >
+            GitHub ↗
           </a>
         </div>
       </div>
 
-      <div className="shrink-0">
-        <img
-          src="/NgocTuandz.jpg"
-          alt="Ảnh chân dung Nguyễn Ngọc Tuấn"
-          width={160}
-          height={160}
-          className="h-40 w-40 rounded-2xl border-2 border-brand-500 object-cover object-top shadow-md"
-        />
-      </div>
+      <figure className="mx-auto w-48 space-y-2 md:mx-0 md:w-full">
+        <div className="aspect-[4/5] overflow-hidden rounded-xl border border-paper-border bg-white p-1.5 transition-colors duration-300 dark:border-charcoal-border dark:bg-charcoal-surface">
+          <img
+            src="/NgocTuandz.jpg"
+            alt="Ảnh chân dung Nguyễn Ngọc Tuấn"
+            width={220}
+            height={275}
+            className="h-full w-full rounded-lg object-cover object-top"
+          />
+        </div>
+        <figcaption className="text-center font-mono text-[11px] text-ink-caption dark:text-ink-dark-caption">
+          TP.HCM · PHY10615
+        </figcaption>
+      </figure>
     </section>
   );
 }
